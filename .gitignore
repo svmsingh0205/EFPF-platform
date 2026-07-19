@@ -1,0 +1,71 @@
+# ============================================================================
+# EFPF Platform - .gitignore
+# Python, PySpark, FastAPI, Azure SQL, and Databricks / Fabric Project
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# 1. DATA FILES (Crucial: Never commit raw/cleansed enterprise data to Git!)
+# ----------------------------------------------------------------------------
+data/
+*.csv
+*.parquet
+*.json
+*.xml
+*.dat
+*.delta/
+_delta_log/
+*.db
+*.sqlite
+*.sqlite3
+
+# ----------------------------------------------------------------------------
+# 2. LOCAL DATABASE & CREDENTIALS / ENV VARIABLES
+# ----------------------------------------------------------------------------
+*.bak
+*.mdf
+*.ldf
+.env
+.env.*
+!.env.example
+secrets.json
+config.local.py
+azure_credentials.json
+
+# ----------------------------------------------------------------------------
+# 3. PYTHON VIRTUAL ENVIRONMENTS & CACHE
+# ----------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.mypy_cache/
+.ruff_cache/
+
+# ----------------------------------------------------------------------------
+# 4. JUPYTER / DATABRICKS NOTEBOOKS & CHECKPOINTS
+# ----------------------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# ----------------------------------------------------------------------------
+# 5. IDE & OS FILES
+# ----------------------------------------------------------------------------
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
